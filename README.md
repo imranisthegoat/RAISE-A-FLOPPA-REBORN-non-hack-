@@ -1,1 +1,5 @@
 # RAISE-A-FLOPPA-REBORN-non-hack-
+F6 to auto detect and click floppa
+F8 for debug
+F7 to stop
+arrow up and down to change floppa angle
